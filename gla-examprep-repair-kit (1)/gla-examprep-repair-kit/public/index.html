@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172554">
+  <meta name="description" content="GLA ExamPrep — subject-wise practice quizzes, instant feedback and saved exam progress.">
+  <title>GLA ExamPrep | Learn. Practice. Succeed.</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-container">
+      <a class="brand" href="#top" aria-label="GLA ExamPrep home">
+        <span class="brand-icon" aria-hidden="true">G</span>
+        <span>GLA <strong>ExamPrep</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#top">Home</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#dashboard" id="dashboardNav" hidden>Dashboard</a>
+        <a href="#adminPanel" id="adminNavLink" hidden>Admin</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">LEARN · PRACTICE · SUCCEED</p>
+        <h1>Prepare smarter.<br><span>Perform better.</span></h1>
+        <p>Practice computer science subjects with focused quizzes, simple explanations and a progress history that stays with your account.</p>
+        <a class="primary-button" href="#subjects">Explore subjects <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-stats" aria-label="Question bank summary">
+        <div class="hero-stat"><strong>200</strong><span>Practice questions</span></div>
+        <div class="hero-stat"><strong>13</strong><span>Subject areas</span></div>
+        <div class="hero-stat"><strong>3</strong><span>Difficulty levels</span></div>
+      </div>
+    </section>
+
+    <section class="auth-card" id="authSection">
+      <div class="section-heading compact">
+        <p class="eyebrow">STUDENT ACCOUNT</p>
+        <h2>Welcome to GLA ExamPrep</h2>
+        <p>Sign in to save attempts and continue your preparation on another device.</p>
+      </div>
+      <form id="loginForm" class="auth-form">
+        <label for="authEmail">Email address</label>
+        <input id="authEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="authPassword">Password</label>
+        <input id="authPassword" type="password" autocomplete="current-password" minlength="6" placeholder="Enter your password" required>
+        <div class="auth-actions">
+          <button class="primary-button" type="submit">Sign in</button>
+          <button class="secondary-button" type="button" id="signupBtn">Create account</button>
+        </div>
+      </form>
+      <div class="auth-divider"><span>OR</span></div>
+      <button class="google-button" type="button" id="googleLoginBtn"><span class="google-g">G</span> Continue with Google</button>
+      <p class="status-message" id="authMessage" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="account-strip" id="userSection" hidden>
+      <div>
+        <p class="eyebrow">SIGNED IN</p>
+        <h2 id="welcomeTitle">Welcome back!</h2>
+        <p id="userEmail" class="muted"></p>
+      </div>
+      <button class="secondary-button" type="button" id="logoutBtn">Sign out</button>
+    </section>
+
+    <section class="dashboard section-block" id="dashboard" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">YOUR LEARNING SNAPSHOT</p>
+        <h2>Performance dashboard</h2>
+        <p>These numbers are calculated from your saved quiz attempts.</p>
+      </div>
+      <div class="stats-grid">
+        <article class="stat-card"><span>Total quizzes</span><strong id="statQuizzes">0</strong></article>
+        <article class="stat-card"><span>Questions attempted</span><strong id="statQuestions">0</strong></article>
+        <article class="stat-card"><span>Correct answers</span><strong id="statCorrect">0</strong></article>
+        <article class="stat-card"><span>Incorrect answers</span><strong id="statIncorrect">0</strong></article>
+        <article class="stat-card"><span>Average score</span><strong id="statAverageScore">0%</strong></article>
+        <article class="stat-card"><span>Overall accuracy</span><strong id="statAccuracy">0%</strong></article>
+        <article class="stat-card"><span>Recent trend</span><strong id="statTrend">—</strong></article>
+      </div>
+      <div class="dashboard-grid">
+        <article class="panel">
+          <div class="panel-heading"><h3>Subject-wise performance</h3><span class="small-note">Based on saved attempts</span></div>
+          <div id="subjectPerformance" class="performance-list"><p class="empty-state">Complete a quiz to see your progress here.</p></div>
+        </article>
+        <article class="panel">
+          <div class="panel-heading"><h3>Recent attempts</h3><span class="small-note">Latest first</span></div>
+          <div id="recentAttempts" class="attempt-list"><p class="empty-state">No attempts saved yet.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block" id="subjects">
+      <div class="section-heading">
+        <p class="eyebrow">13 SUBJECT AREAS</p>
+        <h2>Explore subjects</h2>
+        <p>Choose an area to find topic-wise quizzes. Filter by difficulty before you start.</p>
+      </div>
+      <label class="search-wrap" for="searchInput">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Search subjects..." autocomplete="off">
+      </label>
+      <div class="subject-grid" id="subjectGrid">
+        <p class="empty-state">Loading subjects from Firebase…</p>
+      </div>
+      <p class="status-message" id="subjectStatus" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="section-block quiz-catalog" id="quizCatalog" hidden>
+      <div class="catalog-heading">
+        <div>
+          <p class="eyebrow">PRACTICE LIBRARY</p>
+          <h2 id="catalogTitle">Available quizzes</h2>
+          <p id="catalogDescription" class="muted"></p>
+        </div>
+        <button class="secondary-button" type="button" id="catalogBackButton">All subjects</button>
+      </div>
+      <div class="filters">
+        <label>Topic
+          <select id="topicFilter"><option value="">All topics</option></select>
+        </label>
+        <label>Difficulty
+          <select id="difficultyFilter">
+            <option value="">All levels</option>
+            <option>Easy</option><option>Medium</option><option>Hard</option>
+          </select>
+        </label>
+      </div>
+      <div class="quiz-grid" id="quizGrid"></div>
+      <p class="status-message" id="quizCatalogStatus" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="quiz-panel section-block" id="quizSection" hidden>
+      <div class="quiz-topline">
+        <div>
+          <p class="eyebrow">PRACTICE SESSION</p>
+          <h2 id="quizTitle">Quiz</h2>
+          <p id="quizMeta" class="muted"></p>
+        </div>
+        <div class="timer-card" id="timerCard" hidden><span>TIME LEFT</span><strong id="quizTimer">00:00</strong></div>
+      </div>
+      <div class="progress-track"><div id="quizProgressBar" class="progress-fill"></div></div>
+      <div class="question-layout">
+        <aside class="question-sidebar">
+          <p class="small-note">QUESTION NAVIGATION</p>
+          <div id="questionNav" class="question-nav"></div>
+          <p id="answeredCount" class="small-note">0 answered</p>
+        </aside>
+        <article class="question-card">
+          <p class="question-position" id="questionPosition">Question 1</p>
+          <h3 id="questionText"></h3>
+          <div id="answerOptions" class="answer-options"></div>
+          <p id="questionFeedback" class="status-message" role="status" aria-live="polite"></p>
+          <div class="quiz-controls">
+            <button class="secondary-button" type="button" id="previousButton">Previous</button>
+            <button class="primary-button" type="button" id="nextButton">Next</button>
+            <button class="submit-button" type="button" id="submitQuizButton">Submit quiz</button>
+          </div>
+        </article>
+      </div>
+      <p class="small-note draft-note">Your selected answers are saved as a private in-progress draft while you are signed in.</p>
+    </section>
+
+    <section class="result-panel section-block" id="resultSection" hidden>
+      <div class="result-heading">
+        <p class="eyebrow">SESSION COMPLETE</p>
+        <h2 id="resultTitle">Quiz result</h2>
+        <p id="resultSubtitle" class="muted"></p>
+      </div>
+      <div class="result-stats" id="resultStats"></div>
+      <div class="review-heading"><h3>Answer review</h3><p class="muted">Correct answers and explanations from the secured answer key.</p></div>
+      <div id="answerReview" class="answer-review"></div>
+      <div class="result-actions">
+        <button class="secondary-button" type="button" id="backToQuizzesButton">Back to quizzes</button>
+        <button class="primary-button" type="button" id="dashboardButton">View dashboard</button>
+      </div>
+    </section>
+
+    <section class="section-block admin-panel" id="adminPanel" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">RESTRICTED CONTROLS</p>
+        <h2>Admin dashboard</h2>
+        <p>Only accounts listed in Firestore <code>admins/{uid}</code> with <code>role: "admin"</code> can manage the question bank.</p>
+      </div>
+      <div class="admin-grid">
+        <form id="addSubjectForm" class="panel form-panel">
+          <h3>Add subject</h3>
+          <label for="newSubjectName">Subject name</label>
+          <input id="newSubjectName" required maxlength="80" placeholder="e.g. Computer Graphics">
+          <label for="newSubjectDescription">Description</label>
+          <input id="newSubjectDescription" maxlength="180" placeholder="Short subject description">
+          <button class="primary-button" type="submit">Add subject</button>
+        </form>
+        <form id="addQuizForm" class="panel form-panel">
+          <h3>Add practice quiz</h3>
+          <label for="quizSubject">Subject</label>
+          <select id="quizSubject" required><option value="">Select a subject</option></select>
+          <label for="newQuizTitle">Quiz title</label>
+          <input id="newQuizTitle" required maxlength="100" placeholder="e.g. Process Scheduling">
+          <div class="form-row">
+            <label>Topic<input id="newQuizTopic" required maxlength="80" placeholder="Topic"></label>
+            <label>Difficulty<select id="newQuizDifficulty"><option>Easy</option><option selected>Medium</option><option>Hard</option></select></label>
+          </div>
+          <label for="newQuizDuration">Time limit (minutes; 0 = untimed)</label>
+          <input id="newQuizDuration" type="number" min="0" max="180" value="10">
+          <label for="newQuizQuestions">Questions JSON</label>
+          <textarea id="newQuizQuestions" rows="8" required placeholder='[{"question":"...","options":["A","B","C","D"],"answer":0,"explanation":"..."}]'></textarea>
+          <button class="primary-button" type="submit">Save quiz</button>
+        </form>
+      </div>
+      <div class="panel admin-lists">
+        <div><h3>Subjects</h3><div id="adminSubjectsList" class="admin-list"></div></div>
+        <div><h3>Quizzes</h3><div id="adminQuizzesList" class="admin-list"></div></div>
+        <div><h3>Registered profiles</h3><div id="adminUsersList" class="admin-list"></div></div>
+      </div>
+      <p id="adminStatus" class="status-message" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="about">
+    <div class="footer-container">
+      <div><a class="brand footer-brand" href="#top"><span class="brand-icon">G</span><span>GLA <strong>ExamPrep</strong></span></a><p>A student-focused platform for practicing computer science subjects and preparing for examinations.</p></div>
+      <div><h3>Quick links</h3><a href="#top">Home</a><a href="#subjects">Subjects</a><a href="#dashboard">Dashboard</a></div>
+      <div><h3>Important note</h3><p class="disclaimer">An independent student project; not an official GLA University website. The practice bank is generated for revision and is not represented as official PYQs.</p></div>
+    </div>
+    <div class="footer-bottom">© <span id="currentYear"></span> GLA ExamPrep · Learn. Practice. Succeed.</div>
+  </footer>
+</body>
+</html>

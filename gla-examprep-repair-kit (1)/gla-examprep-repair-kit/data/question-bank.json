@@ -1,0 +1,3228 @@
+{
+  "title": "GLA ExamPrep Practice Question Bank",
+  "version": 1,
+  "questionCount": 200,
+  "notice": "Original generated practice questions. These are not official GLA University previous-year questions.",
+  "difficultyDistribution": {
+    "Easy": 73,
+    "Medium": 100,
+    "Hard": 27
+  },
+  "subjectDistribution": {
+    "Data Structures and Algorithms": 20,
+    "Operating Systems": 20,
+    "Computer Networks": 20,
+    "Database Management Systems": 16,
+    "Object-Oriented Programming": 14,
+    "Java Programming": 14,
+    "Python Programming": 14,
+    "Discrete Mathematics": 16,
+    "Computer Organization": 14,
+    "Software Engineering": 14,
+    "Web Development": 14,
+    "Mathematics and Aptitude": 14,
+    "General Computer Science": 10
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Arrays",
+      "difficulty": "Easy",
+      "question": "What is the time complexity of accessing an element by index in an array?",
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "O(n log n)"
+      ],
+      "answer": 0,
+      "explanation": "An array stores elements in contiguous indexed positions, so the address of an element can be calculated directly.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q002",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Arrays",
+      "difficulty": "Easy",
+      "question": "Which technique is commonly used to find a pair in a sorted array whose sum equals a target?",
+      "options": [
+        "Two pointers",
+        "Depth-first search",
+        "Heap sort",
+        "Topological sorting"
+      ],
+      "answer": 0,
+      "explanation": "Two pointers move inward from both ends and can find the pair in linear time.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q003",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Linked Lists",
+      "difficulty": "Easy",
+      "question": "Which pointer value normally marks the end of a singly linked list?",
+      "options": [
+        "null",
+        "The head pointer",
+        "The previous node",
+        "A pointer to the middle node"
+      ],
+      "answer": 0,
+      "explanation": "The last node's next pointer is null because there is no node after it.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q004",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Stacks",
+      "difficulty": "Easy",
+      "question": "Which principle does a stack follow?",
+      "options": [
+        "Last In, First Out",
+        "First In, First Out",
+        "Random access",
+        "Smallest first"
+      ],
+      "answer": 0,
+      "explanation": "A stack removes the most recently inserted item first, following LIFO.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q005",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Queues",
+      "difficulty": "Easy",
+      "question": "Which operation removes an element from a standard queue?",
+      "options": [
+        "Dequeue",
+        "Push",
+        "Peek only",
+        "Hash"
+      ],
+      "answer": 0,
+      "explanation": "Dequeue removes the element at the front of a FIFO queue.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q006",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Trees",
+      "difficulty": "Medium",
+      "question": "In a binary search tree, where are keys smaller than a node's key normally stored?",
+      "options": [
+        "In its left subtree",
+        "In its right subtree",
+        "Only in leaf nodes",
+        "In a separate queue"
+      ],
+      "answer": 0,
+      "explanation": "The binary-search-tree ordering places smaller keys in the left subtree and larger keys in the right subtree.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q007",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Trees",
+      "difficulty": "Medium",
+      "question": "What is the maximum number of nodes at level L of a binary tree when the root is level 0?",
+      "options": [
+        "2^L",
+        "L^2",
+        "2L",
+        "L + 1"
+      ],
+      "answer": 0,
+      "explanation": "Each level can contain twice as many nodes as the previous level, giving 2^L at level L.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q008",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Trees",
+      "difficulty": "Medium",
+      "question": "Which traversal of a binary search tree visits keys in non-decreasing order?",
+      "options": [
+        "Inorder",
+        "Preorder",
+        "Postorder",
+        "Level order"
+      ],
+      "answer": 0,
+      "explanation": "Inorder traversal visits left subtree, node, then right subtree, which respects BST key order.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q009",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Graphs",
+      "difficulty": "Medium",
+      "question": "Which algorithm is appropriate for finding shortest paths from one source when all edge weights are non-negative?",
+      "options": [
+        "Dijkstra's algorithm",
+        "Kruskal's algorithm",
+        "Depth-first search only",
+        "Prim's algorithm"
+      ],
+      "answer": 0,
+      "explanation": "Dijkstra repeatedly finalizes the nearest unvisited vertex and is correct for non-negative edge weights.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q010",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Graphs",
+      "difficulty": "Medium",
+      "question": "Which data structure is commonly used for breadth-first search?",
+      "options": [
+        "Queue",
+        "Stack",
+        "Binary search tree",
+        "Disjoint set only"
+      ],
+      "answer": 0,
+      "explanation": "BFS explores vertices in layers, so a FIFO queue stores the frontier.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q011",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Searching",
+      "difficulty": "Easy",
+      "question": "What is the time complexity of binary search on a sorted array?",
+      "options": [
+        "O(log n)",
+        "O(n)",
+        "O(n^2)",
+        "O(1) in every case"
+      ],
+      "answer": 0,
+      "explanation": "Binary search halves the remaining search interval after each comparison.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q012",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Sorting",
+      "difficulty": "Medium",
+      "question": "What is the average time complexity of quicksort?",
+      "options": [
+        "O(n log n)",
+        "O(n^2)",
+        "O(log n)",
+        "O(n)"
+      ],
+      "answer": 0,
+      "explanation": "With reasonably balanced partitions, quicksort performs O(log n) levels of partitioning over O(n) work per level.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q013",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Sorting",
+      "difficulty": "Medium",
+      "question": "Which sorting algorithm is stable in its standard implementation and has O(n log n) worst-case time?",
+      "options": [
+        "Merge sort",
+        "Selection sort",
+        "Heap sort",
+        "Standard quicksort"
+      ],
+      "answer": 0,
+      "explanation": "Merge sort preserves the relative order of equal elements when ties are merged consistently and runs in O(n log n).",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q014",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Hashing",
+      "difficulty": "Medium",
+      "question": "What is a collision in a hash table?",
+      "options": [
+        "Two keys map to the same table index",
+        "A key is deleted",
+        "The table is sorted",
+        "A key has no value"
+      ],
+      "answer": 0,
+      "explanation": "A collision occurs when distinct keys produce the same hash-table slot.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q015",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Complexity",
+      "difficulty": "Medium",
+      "question": "What is the time complexity of inserting at the head of a singly linked list when the head pointer is known?",
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "O(n log n)"
+      ],
+      "answer": 0,
+      "explanation": "The new node is linked to the old head and the head pointer is updated using a constant number of operations.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q016",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Stacks",
+      "difficulty": "Medium",
+      "question": "Which data structure is most directly used to manage function calls and recursive execution?",
+      "options": [
+        "Call stack",
+        "Priority queue",
+        "Hash table",
+        "Circular queue"
+      ],
+      "answer": 0,
+      "explanation": "Each function call adds a stack frame, which is removed when the call returns.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q017",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Dynamic Programming",
+      "difficulty": "Hard",
+      "question": "What is the main idea behind dynamic programming?",
+      "options": [
+        "Store and reuse solutions to overlapping subproblems",
+        "Always choose the locally largest item",
+        "Explore every permutation without storing results",
+        "Sort input before every operation"
+      ],
+      "answer": 0,
+      "explanation": "Dynamic programming avoids recomputing overlapping subproblems by storing their answers, often using memoization or tabulation.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q018",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Graphs",
+      "difficulty": "Hard",
+      "question": "For a connected undirected graph with V vertices, how many edges does a spanning tree contain?",
+      "options": [
+        "V - 1",
+        "V",
+        "V + 1",
+        "V squared"
+      ],
+      "answer": 0,
+      "explanation": "A tree is connected and acyclic; every tree with V vertices has exactly V - 1 edges.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q019",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Graphs",
+      "difficulty": "Hard",
+      "question": "Which algorithm finds a minimum spanning tree by repeatedly selecting the globally lightest safe edge?",
+      "options": [
+        "Kruskal's algorithm",
+        "Dijkstra's algorithm",
+        "Bellman-Ford algorithm",
+        "Floyd-Warshall algorithm"
+      ],
+      "answer": 0,
+      "explanation": "Kruskal sorts edges by weight and adds an edge when it connects two different components.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q020",
+      "subject": "Data Structures and Algorithms",
+      "topic": "Complexity",
+      "difficulty": "Hard",
+      "question": "What is the worst-case time complexity of inserting n items one by one into an unbalanced binary search tree when input is already sorted?",
+      "options": [
+        "O(n^2)",
+        "O(n log n)",
+        "O(log n)",
+        "O(n)"
+      ],
+      "answer": 0,
+      "explanation": "Sorted insertion can create a chain of height n, so the successive insertions take 1 + 2 + ... + n = O(n^2).",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q021",
+      "subject": "Operating Systems",
+      "topic": "Kernel",
+      "difficulty": "Easy",
+      "question": "What is the kernel in an operating system?",
+      "options": [
+        "The core that manages hardware and system resources",
+        "A user document",
+        "A web browser plugin",
+        "A peripheral device"
+      ],
+      "answer": 0,
+      "explanation": "The kernel is the core of the OS and manages resources such as CPU, memory, files and I/O devices.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q022",
+      "subject": "Operating Systems",
+      "topic": "Kernel Functions",
+      "difficulty": "Easy",
+      "question": "Which kernel function decides which process gets CPU time?",
+      "options": [
+        "CPU scheduling",
+        "File compression",
+        "Screen rendering",
+        "DNS lookup"
+      ],
+      "answer": 0,
+      "explanation": "CPU scheduling selects a process to run and determines how CPU time is shared.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q023",
+      "subject": "Operating Systems",
+      "topic": "Critical Section",
+      "difficulty": "Easy",
+      "question": "What is a critical section?",
+      "options": [
+        "A part of a program that accesses shared resources",
+        "The operating system boot screen",
+        "A disk partition",
+        "A compiler warning"
+      ],
+      "answer": 0,
+      "explanation": "A critical section is code that accesses shared data or resources and must be protected from conflicting concurrent access.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q024",
+      "subject": "Operating Systems",
+      "topic": "Critical Section",
+      "difficulty": "Medium",
+      "question": "Which condition requires that only one process at a time enter a critical section?",
+      "options": [
+        "Mutual exclusion",
+        "Progress",
+        "Bounded waiting",
+        "Paging"
+      ],
+      "answer": 0,
+      "explanation": "Mutual exclusion prevents simultaneous execution in the critical section for the same protected resource.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q025",
+      "subject": "Operating Systems",
+      "topic": "Critical Section",
+      "difficulty": "Medium",
+      "question": "Which critical-section condition prevents a process from waiting forever?",
+      "options": [
+        "Bounded waiting",
+        "Mutual exclusion",
+        "Cache coherence",
+        "Thrashing"
+      ],
+      "answer": 0,
+      "explanation": "Bounded waiting places a limit on how long a process waits before receiving its turn.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q026",
+      "subject": "Operating Systems",
+      "topic": "File Systems",
+      "difficulty": "Easy",
+      "question": "What is the primary purpose of a file system?",
+      "options": [
+        "Organize, store and retrieve files on storage devices",
+        "Schedule CPU instructions",
+        "Translate domain names",
+        "Render web pages"
+      ],
+      "answer": 0,
+      "explanation": "A file system manages how files and directories are stored, named and retrieved.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q027",
+      "subject": "Operating Systems",
+      "topic": "File Allocation",
+      "difficulty": "Medium",
+      "question": "Which file allocation method stores a file's blocks next to each other on disk?",
+      "options": [
+        "Contiguous allocation",
+        "Linked allocation",
+        "Indexed allocation",
+        "Hashed allocation"
+      ],
+      "answer": 0,
+      "explanation": "Contiguous allocation stores a file in consecutive disk blocks, enabling fast sequential and direct access.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q028",
+      "subject": "Operating Systems",
+      "topic": "File Allocation",
+      "difficulty": "Medium",
+      "question": "Which file allocation method uses pointers to connect file blocks that may be scattered on disk?",
+      "options": [
+        "Linked allocation",
+        "Contiguous allocation",
+        "Indexed allocation",
+        "Mirrored allocation"
+      ],
+      "answer": 0,
+      "explanation": "Linked allocation stores a pointer in each block to identify the next block of the file.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q029",
+      "subject": "Operating Systems",
+      "topic": "File Allocation",
+      "difficulty": "Medium",
+      "question": "In indexed allocation, where are the addresses of a file's data blocks stored?",
+      "options": [
+        "In a separate index block",
+        "Only in the file name",
+        "In the CPU register",
+        "In the first byte of every unrelated file"
+      ],
+      "answer": 0,
+      "explanation": "An index block stores the addresses of the file's blocks, supporting direct access without requiring contiguous storage.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q030",
+      "subject": "Operating Systems",
+      "topic": "File Access",
+      "difficulty": "Easy",
+      "question": "Which file access method reads records in order, one after another?",
+      "options": [
+        "Sequential access",
+        "Direct access",
+        "Indexed access",
+        "Associative access"
+      ],
+      "answer": 0,
+      "explanation": "Sequential access processes data in sequence from the beginning or current position.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q031",
+      "subject": "Operating Systems",
+      "topic": "File Permissions",
+      "difficulty": "Easy",
+      "question": "Which permission allows a user to modify a file?",
+      "options": [
+        "Write",
+        "Read",
+        "Execute",
+        "List only"
+      ],
+      "answer": 0,
+      "explanation": "Write permission allows changing the contents of a file.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q032",
+      "subject": "Operating Systems",
+      "topic": "Page Replacement",
+      "difficulty": "Medium",
+      "question": "Which page replacement algorithm removes the page that has been in memory the longest?",
+      "options": [
+        "FIFO",
+        "LRU",
+        "Optimal",
+        "Least frequently used"
+      ],
+      "answer": 0,
+      "explanation": "FIFO replaces the page that entered memory earliest.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q033",
+      "subject": "Operating Systems",
+      "topic": "Page Replacement",
+      "difficulty": "Medium",
+      "question": "What is Belady's Anomaly?",
+      "options": [
+        "Increasing frame count can increase page faults for some reference strings",
+        "A TLB hit always causes a page fault",
+        "A disk head stops moving",
+        "A process always enters deadlock"
+      ],
+      "answer": 0,
+      "explanation": "Belady's Anomaly can occur with FIFO: more frames do not always mean fewer page faults.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q034",
+      "subject": "Operating Systems",
+      "topic": "TLB",
+      "difficulty": "Easy",
+      "question": "What does a Translation Lookaside Buffer store?",
+      "options": [
+        "Recently used page-table entries",
+        "Entire user files",
+        "CPU scheduling queues",
+        "Disk request histories"
+      ],
+      "answer": 0,
+      "explanation": "A TLB is a small, fast cache of address translations used to speed up virtual-to-physical address translation.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q035",
+      "subject": "Operating Systems",
+      "topic": "TLB",
+      "difficulty": "Medium",
+      "question": "A TLB miss means that:",
+      "options": [
+        "The translation is not in the TLB; the page may still be in RAM",
+        "The requested page is definitely absent from RAM",
+        "The computer has no page table",
+        "The process must be terminated"
+      ],
+      "answer": 0,
+      "explanation": "A TLB miss requires a page-table lookup; it does not by itself imply a page fault.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q036",
+      "subject": "Operating Systems",
+      "topic": "Disk Scheduling",
+      "difficulty": "Medium",
+      "question": "Which disk scheduling algorithm chooses the pending request closest to the current head position?",
+      "options": [
+        "SSTF",
+        "FCFS",
+        "SCAN",
+        "C-SCAN"
+      ],
+      "answer": 0,
+      "explanation": "Shortest Seek Time First selects the request requiring the least head movement from the current position.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q037",
+      "subject": "Operating Systems",
+      "topic": "Disk Scheduling",
+      "difficulty": "Medium",
+      "question": "Which algorithm moves the disk head in one direction to the end, then reverses direction?",
+      "options": [
+        "SCAN",
+        "SSTF",
+        "C-LOOK",
+        "FCFS"
+      ],
+      "answer": 0,
+      "explanation": "SCAN is also called the elevator algorithm because the head sweeps toward an end and then reverses.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q038",
+      "subject": "Operating Systems",
+      "topic": "Deadlocks",
+      "difficulty": "Easy",
+      "question": "Which list contains the four necessary conditions for deadlock?",
+      "options": [
+        "Mutual exclusion, hold and wait, no preemption, circular wait",
+        "Paging, segmentation, caching, buffering",
+        "Read, write, execute, delete",
+        "Fetch, decode, execute, store"
+      ],
+      "answer": 0,
+      "explanation": "Deadlock requires all four Coffman conditions to hold simultaneously.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q039",
+      "subject": "Operating Systems",
+      "topic": "Deadlocks",
+      "difficulty": "Hard",
+      "question": "In a resource-allocation graph with one instance of each resource type, what does a cycle indicate?",
+      "options": [
+        "Deadlock",
+        "A guaranteed safe state",
+        "A cache hit",
+        "A completed process"
+      ],
+      "answer": 0,
+      "explanation": "For single-instance resource types, a cycle in the resource-allocation graph is sufficient to indicate deadlock.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q040",
+      "subject": "Operating Systems",
+      "topic": "Memory Management",
+      "difficulty": "Medium",
+      "question": "What is external fragmentation?",
+      "options": [
+        "Free memory exists but is split into non-contiguous small holes",
+        "A process uses no memory",
+        "Every page has the same size",
+        "The CPU cache is full"
+      ],
+      "answer": 0,
+      "explanation": "External fragmentation occurs when total free memory may be sufficient but is scattered into separate holes.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q041",
+      "subject": "Computer Networks",
+      "topic": "OSI Model",
+      "difficulty": "Easy",
+      "question": "Which OSI layer is responsible for routing packets between networks?",
+      "options": [
+        "Network layer",
+        "Physical layer",
+        "Presentation layer",
+        "Session layer"
+      ],
+      "answer": 0,
+      "explanation": "The Network layer handles logical addressing and routing packets across interconnected networks.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q042",
+      "subject": "Computer Networks",
+      "topic": "Transmission Media",
+      "difficulty": "Easy",
+      "question": "Which transmission medium carries data using pulses of light through a glass or plastic core?",
+      "options": [
+        "Optical fiber",
+        "Coaxial cable",
+        "Twisted pair",
+        "Radio wave"
+      ],
+      "answer": 0,
+      "explanation": "Optical fiber guides light signals and supports high bandwidth over long distances.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q043",
+      "subject": "Computer Networks",
+      "topic": "Network Topologies",
+      "difficulty": "Medium",
+      "question": "Which topology connects every node directly to every other node?",
+      "options": [
+        "Full mesh",
+        "Bus",
+        "Star",
+        "Ring"
+      ],
+      "answer": 0,
+      "explanation": "A full-mesh topology has a dedicated link between every pair of nodes, providing high redundancy at high cost.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q044",
+      "subject": "Computer Networks",
+      "topic": "Switching",
+      "difficulty": "Medium",
+      "question": "In packet switching, data is:",
+      "options": [
+        "Divided into packets that are forwarded through the network",
+        "Sent only over a permanently reserved circuit",
+        "Stored only on a USB drive",
+        "Converted into CPU instructions"
+      ],
+      "answer": 0,
+      "explanation": "Packet switching divides data into packets that can be routed independently through shared network links.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q045",
+      "subject": "Computer Networks",
+      "topic": "ALOHA",
+      "difficulty": "Medium",
+      "question": "In pure ALOHA, what is the vulnerable period for a frame of transmission time T?",
+      "options": [
+        "2T",
+        "T",
+        "T/2",
+        "4T"
+      ],
+      "answer": 0,
+      "explanation": "In pure ALOHA, a frame can collide with another frame that begins within one frame time before or after it, giving a vulnerable period of 2T.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q046",
+      "subject": "Computer Networks",
+      "topic": "CSMA/CD",
+      "difficulty": "Medium",
+      "question": "What does CSMA/CD require a station to do after detecting a collision?",
+      "options": [
+        "Stop transmitting, send a jam signal and retry after backoff",
+        "Continue transmitting without delay",
+        "Switch to IPv6",
+        "Discard the network address"
+      ],
+      "answer": 0,
+      "explanation": "Ethernet CSMA/CD detects collisions, signals them with a jam sequence and uses a backoff interval before retransmission.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q047",
+      "subject": "Computer Networks",
+      "topic": "Error Detection",
+      "difficulty": "Medium",
+      "question": "What is the main purpose of a CRC?",
+      "options": [
+        "Detect transmission errors using polynomial division",
+        "Encrypt a message with a public key",
+        "Assign IP addresses",
+        "Choose a shortest route"
+      ],
+      "answer": 0,
+      "explanation": "A Cyclic Redundancy Check computes a remainder using modulo-2 polynomial division to detect corrupted frames.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q048",
+      "subject": "Computer Networks",
+      "topic": "Error Correction",
+      "difficulty": "Hard",
+      "question": "In a standard Hamming code, how many parity bits r are needed for m data bits?",
+      "options": [
+        "Smallest r satisfying 2^r >= m + r + 1",
+        "r = m - 1 always",
+        "r = 2m",
+        "r = m/2 in every case"
+      ],
+      "answer": 0,
+      "explanation": "The parity-bit count is chosen so the number of possible syndromes can identify each bit position plus the no-error case.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q049",
+      "subject": "Computer Networks",
+      "topic": "IP Addressing",
+      "difficulty": "Easy",
+      "question": "What does an IPv4 address contain?",
+      "options": [
+        "32 bits",
+        "64 bits",
+        "128 bits",
+        "16 bits"
+      ],
+      "answer": 0,
+      "explanation": "IPv4 addresses are 32-bit values, usually written as four decimal octets.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q050",
+      "subject": "Computer Networks",
+      "topic": "Subnetting",
+      "difficulty": "Medium",
+      "question": "How many total IPv4 addresses are in a /26 block?",
+      "options": [
+        "64",
+        "32",
+        "128",
+        "256"
+      ],
+      "answer": 0,
+      "explanation": "A /26 leaves 6 host bits, so the block contains 2^6 = 64 total addresses.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q051",
+      "subject": "Computer Networks",
+      "topic": "Subnetting",
+      "difficulty": "Medium",
+      "question": "For a conventional IPv4 /27 subnet, how many usable host addresses are available?",
+      "options": [
+        "30",
+        "32",
+        "28",
+        "62"
+      ],
+      "answer": 0,
+      "explanation": "A /27 contains 32 addresses; subtract network and broadcast addresses to get 30 usable hosts.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q052",
+      "subject": "Computer Networks",
+      "topic": "CIDR",
+      "difficulty": "Medium",
+      "question": "What is the dotted-decimal subnet mask for /24?",
+      "options": [
+        "255.255.255.0",
+        "255.255.0.0",
+        "255.255.255.128",
+        "255.0.0.0"
+      ],
+      "answer": 0,
+      "explanation": "A /24 mask has 24 leading one bits, which is 255.255.255.0.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q053",
+      "subject": "Computer Networks",
+      "topic": "Routing",
+      "difficulty": "Medium",
+      "question": "When several CIDR routes match a destination, which route is normally selected?",
+      "options": [
+        "The route with the longest matching prefix",
+        "The route with the shortest prefix",
+        "The first row alphabetically",
+        "The route with the largest next-hop address"
+      ],
+      "answer": 0,
+      "explanation": "Longest Prefix Match selects the most specific route that matches the destination address.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q054",
+      "subject": "Computer Networks",
+      "topic": "TCP",
+      "difficulty": "Easy",
+      "question": "Which transport protocol provides a reliable, connection-oriented byte stream?",
+      "options": [
+        "TCP",
+        "UDP",
+        "ARP",
+        "ICMP"
+      ],
+      "answer": 0,
+      "explanation": "TCP establishes a connection and provides ordered, reliable delivery using acknowledgements and retransmissions.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q055",
+      "subject": "Computer Networks",
+      "topic": "TCP",
+      "difficulty": "Medium",
+      "question": "What is the correct order in the TCP three-way handshake?",
+      "options": [
+        "SYN, SYN-ACK, ACK",
+        "ACK, FIN, SYN",
+        "SYN-ACK, FIN, ACK",
+        "FIN, ACK, SYN"
+      ],
+      "answer": 0,
+      "explanation": "The client sends SYN, the server replies SYN-ACK, and the client completes the handshake with ACK.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q056",
+      "subject": "Computer Networks",
+      "topic": "UDP",
+      "difficulty": "Easy",
+      "question": "Which statement best describes UDP?",
+      "options": [
+        "Connectionless transport with no built-in delivery guarantee",
+        "Reliable ordered byte stream",
+        "Network-layer routing protocol",
+        "Name-resolution protocol"
+      ],
+      "answer": 0,
+      "explanation": "UDP sends datagrams without establishing a connection and does not guarantee delivery, ordering or retransmission.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q057",
+      "subject": "Computer Networks",
+      "topic": "DNS",
+      "difficulty": "Easy",
+      "question": "What is the main purpose of DNS?",
+      "options": [
+        "Translate domain names into resource records such as IP addresses",
+        "Encrypt every transport packet",
+        "Allocate MAC addresses",
+        "Schedule network processes"
+      ],
+      "answer": 0,
+      "explanation": "DNS is a distributed naming system that resolves domain names to records such as A and AAAA.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q058",
+      "subject": "Computer Networks",
+      "topic": "FTP",
+      "difficulty": "Medium",
+      "question": "FTP conventionally uses which two TCP connections?",
+      "options": [
+        "A control connection and a separate data connection",
+        "Two DNS connections",
+        "A UDP connection and an ICMP connection",
+        "A single ICMP tunnel"
+      ],
+      "answer": 0,
+      "explanation": "FTP separates command/control traffic from data transfer, traditionally using separate TCP connections.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q059",
+      "subject": "Computer Networks",
+      "topic": "IPv6",
+      "difficulty": "Easy",
+      "question": "How long is an IPv6 address?",
+      "options": [
+        "128 bits",
+        "32 bits",
+        "48 bits",
+        "64 bits"
+      ],
+      "answer": 0,
+      "explanation": "IPv6 uses 128-bit addresses, allowing a vastly larger address space than IPv4.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q060",
+      "subject": "Computer Networks",
+      "topic": "Congestion Control",
+      "difficulty": "Hard",
+      "question": "In TCP congestion avoidance, how does congestion window growth generally behave after slow start?",
+      "options": [
+        "It grows approximately linearly, about one MSS per RTT",
+        "It doubles every RTT forever",
+        "It becomes permanently zero",
+        "It is unrelated to acknowledgements"
+      ],
+      "answer": 0,
+      "explanation": "After the slow-start threshold, congestion avoidance uses additive increase, producing roughly linear growth.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q061",
+      "subject": "Database Management Systems",
+      "topic": "Relational Model",
+      "difficulty": "Easy",
+      "question": "In a relational table, what does a row represent?",
+      "options": [
+        "A tuple or record",
+        "An attribute",
+        "A database server",
+        "An index page"
+      ],
+      "answer": 0,
+      "explanation": "A row is a tuple representing one record in a relation.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q062",
+      "subject": "Database Management Systems",
+      "topic": "Relational Model",
+      "difficulty": "Easy",
+      "question": "What does a column in a relational table represent?",
+      "options": [
+        "An attribute",
+        "A tuple",
+        "A transaction log",
+        "A foreign database"
+      ],
+      "answer": 0,
+      "explanation": "A column represents an attribute or field of the relation.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q063",
+      "subject": "Database Management Systems",
+      "topic": "Keys",
+      "difficulty": "Easy",
+      "question": "What is the main property of a primary key?",
+      "options": [
+        "It uniquely identifies each row and cannot be NULL",
+        "It must contain duplicate values",
+        "It stores only images",
+        "It is always a foreign key"
+      ],
+      "answer": 0,
+      "explanation": "A primary key uniquely identifies every row and its values cannot be NULL.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q064",
+      "subject": "Database Management Systems",
+      "topic": "Keys",
+      "difficulty": "Medium",
+      "question": "What does a foreign key enforce?",
+      "options": [
+        "A relationship and referential integrity with another table",
+        "A sorted order for every column",
+        "Encryption of a database",
+        "Automatic backup scheduling"
+      ],
+      "answer": 0,
+      "explanation": "A foreign key references a candidate or primary key in another table, enforcing valid relationships.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q065",
+      "subject": "Database Management Systems",
+      "topic": "SQL",
+      "difficulty": "Easy",
+      "question": "Which SQL command retrieves rows from a table?",
+      "options": [
+        "SELECT",
+        "INSERT",
+        "UPDATE",
+        "DROP"
+      ],
+      "answer": 0,
+      "explanation": "SELECT queries data from one or more tables.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q066",
+      "subject": "Database Management Systems",
+      "topic": "SQL",
+      "difficulty": "Easy",
+      "question": "Which SQL clause filters groups after aggregation?",
+      "options": [
+        "HAVING",
+        "WHERE",
+        "ORDER BY",
+        "LIMIT"
+      ],
+      "answer": 0,
+      "explanation": "HAVING filters groups formed by GROUP BY, commonly using aggregate conditions.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q067",
+      "subject": "Database Management Systems",
+      "topic": "SQL",
+      "difficulty": "Medium",
+      "question": "Which SQL join returns only rows with matching values in both joined tables?",
+      "options": [
+        "INNER JOIN",
+        "LEFT JOIN",
+        "CROSS JOIN",
+        "FULL OUTER JOIN"
+      ],
+      "answer": 0,
+      "explanation": "INNER JOIN returns combinations for which the join condition matches on both sides.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q068",
+      "subject": "Database Management Systems",
+      "topic": "Normalization",
+      "difficulty": "Medium",
+      "question": "What problem is normalization primarily intended to reduce?",
+      "options": [
+        "Insertion, update and deletion anomalies",
+        "Network packet loss",
+        "CPU cache misses",
+        "Password guessing"
+      ],
+      "answer": 0,
+      "explanation": "Normalization organizes relations to reduce redundancy and prevent data anomalies.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q069",
+      "subject": "Database Management Systems",
+      "topic": "Normalization",
+      "difficulty": "Medium",
+      "question": "A relation is in First Normal Form (1NF) when:",
+      "options": [
+        "Each attribute contains atomic values and there are no repeating groups",
+        "Every non-key attribute depends on the whole key",
+        "There are no transitive dependencies",
+        "Every table has exactly two columns"
+      ],
+      "answer": 0,
+      "explanation": "1NF requires each cell to hold a single atomic value and each row to be uniquely identifiable.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q070",
+      "subject": "Database Management Systems",
+      "topic": "Transactions",
+      "difficulty": "Easy",
+      "question": "What does the Atomicity property of ACID mean?",
+      "options": [
+        "A transaction happens completely or not at all",
+        "Transactions must run alphabetically",
+        "Data is always duplicated",
+        "A transaction cannot read data"
+      ],
+      "answer": 0,
+      "explanation": "Atomicity ensures that a transaction's operations are treated as one indivisible unit.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q071",
+      "subject": "Database Management Systems",
+      "topic": "Transactions",
+      "difficulty": "Easy",
+      "question": "Which ACID property ensures that committed data survives a system failure?",
+      "options": [
+        "Durability",
+        "Isolation",
+        "Atomicity",
+        "Consistency"
+      ],
+      "answer": 0,
+      "explanation": "Durability means that once a transaction commits, its effects persist even after a crash.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q072",
+      "subject": "Database Management Systems",
+      "topic": "Transactions",
+      "difficulty": "Medium",
+      "question": "What is a dirty read?",
+      "options": [
+        "Reading data written by another transaction that has not committed",
+        "Reading a row twice after commit",
+        "Reading an indexed column",
+        "Reading a NULL value"
+      ],
+      "answer": 0,
+      "explanation": "A dirty read occurs when a transaction observes uncommitted changes that may later be rolled back.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q073",
+      "subject": "Database Management Systems",
+      "topic": "Indexes",
+      "difficulty": "Medium",
+      "question": "What is a common benefit of a B+ tree index?",
+      "options": [
+        "Efficient ordered search and range queries",
+        "It guarantees no storage overhead",
+        "It removes the need for tables",
+        "It encrypts records"
+      ],
+      "answer": 0,
+      "explanation": "B+ trees remain balanced and keep keys in sorted order, making lookups and range scans efficient.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q074",
+      "subject": "Database Management Systems",
+      "topic": "Concurrency Control",
+      "difficulty": "Hard",
+      "question": "What does two-phase locking guarantee when transactions follow the protocol?",
+      "options": [
+        "Conflict serializability",
+        "No transaction can ever wait",
+        "All reads are dirty",
+        "The database uses no locks"
+      ],
+      "answer": 0,
+      "explanation": "Growing and shrinking phases in two-phase locking produce conflict-serializable schedules.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q075",
+      "subject": "Database Management Systems",
+      "topic": "ER Model",
+      "difficulty": "Medium",
+      "question": "In an ER diagram, what does a relationship represent?",
+      "options": [
+        "An association among entity sets",
+        "A physical disk block",
+        "A SQL data type",
+        "A query execution plan"
+      ],
+      "answer": 0,
+      "explanation": "A relationship models how entities are associated, such as a student enrolling in a course.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q076",
+      "subject": "Database Management Systems",
+      "topic": "Recovery",
+      "difficulty": "Hard",
+      "question": "What is the purpose of a write-ahead log?",
+      "options": [
+        "Record changes before data pages are written so recovery is possible",
+        "Store only user passwords",
+        "Replace all indexes",
+        "Prevent SQL joins"
+      ],
+      "answer": 0,
+      "explanation": "Write-ahead logging ensures log records reach stable storage before corresponding data pages, supporting redo and undo recovery.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q077",
+      "subject": "Object-Oriented Programming",
+      "topic": "Classes and Objects",
+      "difficulty": "Easy",
+      "question": "What is an object in object-oriented programming?",
+      "options": [
+        "An instance of a class",
+        "A compiler directive",
+        "A database table",
+        "A network packet"
+      ],
+      "answer": 0,
+      "explanation": "An object is a runtime instance with state and behavior defined by its class.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q078",
+      "subject": "Object-Oriented Programming",
+      "topic": "Encapsulation",
+      "difficulty": "Easy",
+      "question": "What does encapsulation mean?",
+      "options": [
+        "Bundling data with methods and controlling access to internal state",
+        "Creating many unrelated functions",
+        "Converting source code to machine code",
+        "Copying an object to a file"
+      ],
+      "answer": 0,
+      "explanation": "Encapsulation combines data and methods and uses access controls to protect an object's implementation.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q079",
+      "subject": "Object-Oriented Programming",
+      "topic": "Inheritance",
+      "difficulty": "Easy",
+      "question": "Which OOP concept allows a class to reuse or extend another class's behavior?",
+      "options": [
+        "Inheritance",
+        "Abstraction",
+        "Compilation",
+        "Serialization"
+      ],
+      "answer": 0,
+      "explanation": "Inheritance lets a derived class acquire and specialize behavior from a base class.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q080",
+      "subject": "Object-Oriented Programming",
+      "topic": "Polymorphism",
+      "difficulty": "Medium",
+      "question": "What is method overriding?",
+      "options": [
+        "A subclass provides its own implementation of an inherited method with a compatible signature",
+        "Two methods have the same name but unrelated parameter lists in one class",
+        "A variable changes its data type automatically",
+        "A class has no constructor"
+      ],
+      "answer": 0,
+      "explanation": "Overriding replaces an inherited method implementation and supports runtime polymorphism.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q081",
+      "subject": "Object-Oriented Programming",
+      "topic": "Polymorphism",
+      "difficulty": "Medium",
+      "question": "Which feature is commonly resolved at runtime in Java?",
+      "options": [
+        "Overridden instance method dispatch",
+        "Method overloading selection",
+        "Primitive arithmetic",
+        "A local variable declaration"
+      ],
+      "answer": 0,
+      "explanation": "For overridden instance methods, the actual object's class determines which implementation runs.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q082",
+      "subject": "Object-Oriented Programming",
+      "topic": "Abstraction",
+      "difficulty": "Easy",
+      "question": "What is abstraction in OOP?",
+      "options": [
+        "Expose essential behavior while hiding implementation details",
+        "Make every field public",
+        "Store all objects in one array",
+        "Avoid using methods"
+      ],
+      "answer": 0,
+      "explanation": "Abstraction describes what an object does while hiding unnecessary details about how it does it.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q083",
+      "subject": "Object-Oriented Programming",
+      "topic": "Constructors",
+      "difficulty": "Easy",
+      "question": "What is the usual role of a constructor?",
+      "options": [
+        "Initialize a newly created object",
+        "Destroy the operating system",
+        "Sort an array",
+        "Open a network port"
+      ],
+      "answer": 0,
+      "explanation": "A constructor establishes an object's initial state when it is created.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q084",
+      "subject": "Object-Oriented Programming",
+      "topic": "Interfaces",
+      "difficulty": "Medium",
+      "question": "Why is an interface useful?",
+      "options": [
+        "It defines a contract that different classes can implement",
+        "It stores only private instance fields",
+        "It creates a database automatically",
+        "It prevents polymorphism"
+      ],
+      "answer": 0,
+      "explanation": "An interface specifies behavior that implementing classes agree to provide, enabling flexible designs.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q085",
+      "subject": "Object-Oriented Programming",
+      "topic": "Composition",
+      "difficulty": "Medium",
+      "question": "What does composition model in OOP?",
+      "options": [
+        "A strong has-a relationship where an object is built from other objects",
+        "A class inheriting from multiple parents only",
+        "A method calling itself",
+        "A variable holding a constant"
+      ],
+      "answer": 0,
+      "explanation": "Composition builds a larger object from component objects and often ties their lifetimes closely.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q086",
+      "subject": "Object-Oriented Programming",
+      "topic": "Access Modifiers",
+      "difficulty": "Easy",
+      "question": "Which access modifier restricts a Java member to its own class?",
+      "options": [
+        "private",
+        "public",
+        "protected",
+        "default package access"
+      ],
+      "answer": 0,
+      "explanation": "Private members can be accessed directly only within the declaring class.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q087",
+      "subject": "Object-Oriented Programming",
+      "topic": "SOLID",
+      "difficulty": "Hard",
+      "question": "Which SOLID principle says a module should have one reason to change?",
+      "options": [
+        "Single Responsibility Principle",
+        "Open/Closed Principle",
+        "Liskov Substitution Principle",
+        "Dependency Inversion Principle"
+      ],
+      "answer": 0,
+      "explanation": "The Single Responsibility Principle encourages each module to have one well-defined responsibility.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q088",
+      "subject": "Object-Oriented Programming",
+      "topic": "SOLID",
+      "difficulty": "Hard",
+      "question": "The Open/Closed Principle says software entities should be:",
+      "options": [
+        "Open for extension but closed for modification",
+        "Open for modification and closed for extension",
+        "Written without interfaces",
+        "Dependent on concrete classes only"
+      ],
+      "answer": 0,
+      "explanation": "The principle favors extending behavior through abstractions rather than repeatedly modifying stable code.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q089",
+      "subject": "Object-Oriented Programming",
+      "topic": "Association",
+      "difficulty": "Medium",
+      "question": "Which relationship means one object uses or communicates with another without necessarily owning its lifetime?",
+      "options": [
+        "Association",
+        "Composition",
+        "Inheritance",
+        "Compilation"
+      ],
+      "answer": 0,
+      "explanation": "Association is a general relationship between objects and does not imply ownership or shared lifetime.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q090",
+      "subject": "Object-Oriented Programming",
+      "topic": "Overloading",
+      "difficulty": "Medium",
+      "question": "What distinguishes method overloading?",
+      "options": [
+        "Methods share a name but differ in parameter lists",
+        "A subclass changes a parent's implementation",
+        "A method is declared private",
+        "Two classes share the same package"
+      ],
+      "answer": 0,
+      "explanation": "Overloaded methods are selected using their differing parameter types, numbers or order at compile time.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q091",
+      "subject": "Java Programming",
+      "topic": "Java Basics",
+      "difficulty": "Easy",
+      "question": "Which keyword declares a class in Java?",
+      "options": [
+        "class",
+        "struct",
+        "define",
+        "recording"
+      ],
+      "answer": 0,
+      "explanation": "The class keyword declares a class in Java.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q092",
+      "subject": "Java Programming",
+      "topic": "Java Basics",
+      "difficulty": "Easy",
+      "question": "Which method signature is the conventional entry point for a Java application?",
+      "options": [
+        "public static void main(String[] args)",
+        "public void start(int x)",
+        "static int run()",
+        "main public String[]"
+      ],
+      "answer": 0,
+      "explanation": "The Java launcher looks for a public static main method with a String array parameter.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q093",
+      "subject": "Java Programming",
+      "topic": "Data Types",
+      "difficulty": "Easy",
+      "question": "Which Java primitive type stores true or false?",
+      "options": [
+        "boolean",
+        "int",
+        "char",
+        "double"
+      ],
+      "answer": 0,
+      "explanation": "The boolean primitive holds either true or false.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q094",
+      "subject": "Java Programming",
+      "topic": "Strings",
+      "difficulty": "Medium",
+      "question": "Why is Java String described as immutable?",
+      "options": [
+        "Its value cannot be changed after the String object is created",
+        "It can contain only one character",
+        "It is stored only on disk",
+        "It cannot be compared"
+      ],
+      "answer": 0,
+      "explanation": "String operations that appear to modify a value create a new String rather than changing the original object.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q095",
+      "subject": "Java Programming",
+      "topic": "Collections",
+      "difficulty": "Medium",
+      "question": "Which Java collection does not allow duplicate elements?",
+      "options": [
+        "Set",
+        "List",
+        "ArrayList",
+        "Queue"
+      ],
+      "answer": 0,
+      "explanation": "The Set interface models a collection of unique elements.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q096",
+      "subject": "Java Programming",
+      "topic": "Collections",
+      "difficulty": "Medium",
+      "question": "Which Java collection is designed for key-value mappings?",
+      "options": [
+        "Map",
+        "Set",
+        "Deque",
+        "Iterator"
+      ],
+      "answer": 0,
+      "explanation": "Map associates each key with a value and does not permit duplicate keys.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q097",
+      "subject": "Java Programming",
+      "topic": "Exceptions",
+      "difficulty": "Easy",
+      "question": "Which block is used to handle an exception in Java?",
+      "options": [
+        "catch",
+        "throws only",
+        "finally only",
+        "package"
+      ],
+      "answer": 0,
+      "explanation": "A catch block handles an exception thrown from its associated try block.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q098",
+      "subject": "Java Programming",
+      "topic": "Exceptions",
+      "difficulty": "Medium",
+      "question": "Which keyword explicitly throws an exception from a method or block?",
+      "options": [
+        "throw",
+        "throws",
+        "catch",
+        "assert"
+      ],
+      "answer": 0,
+      "explanation": "The throw statement raises a specific Throwable object.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q099",
+      "subject": "Java Programming",
+      "topic": "Exceptions",
+      "difficulty": "Medium",
+      "question": "What does a finally block normally do?",
+      "options": [
+        "Runs after try/catch completion, commonly for cleanup",
+        "Runs only when no exception occurs",
+        "Declares a checked exception",
+        "Prevents a method call"
+      ],
+      "answer": 0,
+      "explanation": "A finally block is normally executed whether or not an exception is thrown, except in abrupt JVM termination cases.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q100",
+      "subject": "Java Programming",
+      "topic": "OOP in Java",
+      "difficulty": "Medium",
+      "question": "Which keyword is used to inherit a class in Java?",
+      "options": [
+        "extends",
+        "implements",
+        "inherits",
+        "superclass"
+      ],
+      "answer": 0,
+      "explanation": "A class uses extends to inherit from another class.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q101",
+      "subject": "Java Programming",
+      "topic": "OOP in Java",
+      "difficulty": "Medium",
+      "question": "Which keyword allows a class to implement an interface?",
+      "options": [
+        "implements",
+        "extends",
+        "instanceof",
+        "interfaceOf"
+      ],
+      "answer": 0,
+      "explanation": "A class declares the interfaces it implements using the implements keyword.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q102",
+      "subject": "Java Programming",
+      "topic": "Generics",
+      "difficulty": "Hard",
+      "question": "What is a primary benefit of Java generics?",
+      "options": [
+        "Compile-time type safety for parameterized types",
+        "Automatic conversion of every object to a primitive",
+        "Guaranteed faster execution in all cases",
+        "Removal of all runtime exceptions"
+      ],
+      "answer": 0,
+      "explanation": "Generics let classes and methods operate on typed values and help detect type errors at compile time.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q103",
+      "subject": "Java Programming",
+      "topic": "Streams",
+      "difficulty": "Hard",
+      "question": "What does a Java stream's map operation do?",
+      "options": [
+        "Transforms each element into a corresponding value",
+        "Filters elements using a boolean predicate",
+        "Sorts the source collection in place",
+        "Closes the JVM"
+      ],
+      "answer": 0,
+      "explanation": "map applies a transformation function to each element and returns a stream of mapped values.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q104",
+      "subject": "Java Programming",
+      "topic": "Concurrency",
+      "difficulty": "Hard",
+      "question": "What does the synchronized keyword provide for a Java monitor lock?",
+      "options": [
+        "Mutual exclusion and visibility guarantees around the synchronized region",
+        "Automatic parallel execution of the block",
+        "A persistent database transaction",
+        "A new operating-system process"
+      ],
+      "answer": 0,
+      "explanation": "Entering a synchronized region acquires the monitor, preventing concurrent entry by threads using the same monitor and establishing memory visibility rules.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q105",
+      "subject": "Python Programming",
+      "topic": "Python Basics",
+      "difficulty": "Easy",
+      "question": "Which built-in Python type is an ordered, mutable sequence?",
+      "options": [
+        "list",
+        "tuple",
+        "frozenset",
+        "str"
+      ],
+      "answer": 0,
+      "explanation": "A list preserves order and supports item updates, insertions and removals.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q106",
+      "subject": "Python Programming",
+      "topic": "Python Basics",
+      "difficulty": "Easy",
+      "question": "Which symbol begins a single-line comment in Python?",
+      "options": [
+        "#",
+        "//",
+        "<!--",
+        "/*"
+      ],
+      "answer": 0,
+      "explanation": "Python uses the hash character to start a single-line comment.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q107",
+      "subject": "Python Programming",
+      "topic": "Data Types",
+      "difficulty": "Easy",
+      "question": "Which Python type stores key-value pairs?",
+      "options": [
+        "dict",
+        "set",
+        "tuple",
+        "range"
+      ],
+      "answer": 0,
+      "explanation": "A dictionary maps unique hashable keys to values.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q108",
+      "subject": "Python Programming",
+      "topic": "Data Types",
+      "difficulty": "Medium",
+      "question": "What is the key difference between a list and a tuple?",
+      "options": [
+        "Lists are mutable; tuples are immutable",
+        "Tuples are always larger",
+        "Lists cannot hold mixed types",
+        "Tuples are key-value mappings"
+      ],
+      "answer": 0,
+      "explanation": "A list can be modified after creation, whereas a tuple's item references cannot be reassigned.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q109",
+      "subject": "Python Programming",
+      "topic": "Functions",
+      "difficulty": "Easy",
+      "question": "Which keyword is used to define a function in Python?",
+      "options": [
+        "def",
+        "func",
+        "function",
+        "lambda only"
+      ],
+      "answer": 0,
+      "explanation": "The def keyword introduces a named function definition.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q110",
+      "subject": "Python Programming",
+      "topic": "Functions",
+      "difficulty": "Medium",
+      "question": "What does a Python lambda expression create?",
+      "options": [
+        "A small anonymous function",
+        "A new class",
+        "A file object",
+        "A generator loop only"
+      ],
+      "answer": 0,
+      "explanation": "lambda creates a function expression, typically containing one expression.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q111",
+      "subject": "Python Programming",
+      "topic": "Comprehensions",
+      "difficulty": "Medium",
+      "question": "What does `[x*x for x in range(3)]` evaluate to?",
+      "options": [
+        "[0, 1, 4]",
+        "[1, 4, 9]",
+        "[0, 1, 2]",
+        "[3, 6, 9]"
+      ],
+      "answer": 0,
+      "explanation": "range(3) produces 0, 1 and 2, which are squared to produce 0, 1 and 4.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q112",
+      "subject": "Python Programming",
+      "topic": "Exceptions",
+      "difficulty": "Easy",
+      "question": "Which construct catches an exception in Python?",
+      "options": [
+        "except",
+        "catch",
+        "rescue",
+        "handle"
+      ],
+      "answer": 0,
+      "explanation": "An except clause specifies which exceptions a try block should handle.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q113",
+      "subject": "Python Programming",
+      "topic": "Modules",
+      "difficulty": "Medium",
+      "question": "What is the purpose of `if __name__ == '__main__':`?",
+      "options": [
+        "Run a block only when the file is executed as the main module",
+        "Import every module automatically",
+        "Declare a private class",
+        "Turn a script into a package"
+      ],
+      "answer": 0,
+      "explanation": "When a file is run directly, its __name__ is '__main__'; when imported, it usually has its module name.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q114",
+      "subject": "Python Programming",
+      "topic": "Iterators",
+      "difficulty": "Medium",
+      "question": "What does the `yield` keyword do inside a Python function?",
+      "options": [
+        "Produces a value and suspends the generator's state",
+        "Returns a list and ends the function permanently",
+        "Raises an exception automatically",
+        "Imports a module"
+      ],
+      "answer": 0,
+      "explanation": "yield makes a function a generator, returning values one at a time while preserving execution state.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q115",
+      "subject": "Python Programming",
+      "topic": "OOP in Python",
+      "difficulty": "Medium",
+      "question": "Which method is commonly used to initialize a Python instance?",
+      "options": [
+        "__init__",
+        "__main__",
+        "__newclass__",
+        "__start__"
+      ],
+      "answer": 0,
+      "explanation": "__init__ initializes an instance after it is created.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q116",
+      "subject": "Python Programming",
+      "topic": "Collections",
+      "difficulty": "Medium",
+      "question": "Which Python structure is best suited for membership tests with unique items?",
+      "options": [
+        "set",
+        "list of lists",
+        "string builder",
+        "file handle"
+      ],
+      "answer": 0,
+      "explanation": "Sets use hash-based membership and store unique values, making average membership checks efficient.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q117",
+      "subject": "Python Programming",
+      "topic": "Decorators",
+      "difficulty": "Hard",
+      "question": "What does a Python decorator usually do?",
+      "options": [
+        "Wrap or modify a function or class using another callable",
+        "Convert all integers to strings",
+        "Create a database index",
+        "Execute a loop asynchronously by default"
+      ],
+      "answer": 0,
+      "explanation": "A decorator takes a callable and returns a callable, often adding behavior while preserving the original interface.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q118",
+      "subject": "Python Programming",
+      "topic": "Complexity",
+      "difficulty": "Hard",
+      "question": "Why can repeated string concatenation inside a large Python loop be inefficient?",
+      "options": [
+        "Strings are immutable, so repeated concatenation may copy growing data",
+        "Strings are stored as linked lists by default",
+        "The plus operator always runs in O(1)",
+        "Python forbids string concatenation"
+      ],
+      "answer": 0,
+      "explanation": "Because strings are immutable, repeated concatenation can allocate and copy increasingly large intermediate strings; join is often preferable.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q119",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "difficulty": "Easy",
+      "question": "What is the truth value of p AND q when p is true and q is false?",
+      "options": [
+        "False",
+        "True",
+        "Undefined",
+        "Both true and false"
+      ],
+      "answer": 0,
+      "explanation": "Conjunction is true only when both propositions are true.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q120",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "difficulty": "Easy",
+      "question": "Which connective is true when at least one of p or q is true?",
+      "options": [
+        "OR",
+        "AND",
+        "Biconditional",
+        "NOR"
+      ],
+      "answer": 0,
+      "explanation": "The inclusive disjunction p OR q is true if either proposition or both are true.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q121",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "difficulty": "Medium",
+      "question": "What is the negation of p AND q by De Morgan's law?",
+      "options": [
+        "NOT p OR NOT q",
+        "NOT p AND NOT q",
+        "p OR q",
+        "p AND NOT q"
+      ],
+      "answer": 0,
+      "explanation": "De Morgan's law states that NOT(p AND q) is equivalent to (NOT p) OR (NOT q).",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q122",
+      "subject": "Discrete Mathematics",
+      "topic": "Logical Equivalence",
+      "difficulty": "Medium",
+      "question": "Which expression is logically equivalent to p implies q?",
+      "options": [
+        "NOT p OR q",
+        "p AND NOT q",
+        "p OR NOT q",
+        "NOT p AND q"
+      ],
+      "answer": 0,
+      "explanation": "An implication is false only when p is true and q is false, matching NOT p OR q.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q123",
+      "subject": "Discrete Mathematics",
+      "topic": "Normal Forms",
+      "difficulty": "Medium",
+      "question": "What does PDNF represent?",
+      "options": [
+        "A disjunction of minterms for which the proposition is true",
+        "A conjunction of maxterms for which the proposition is true",
+        "A list of variables in alphabetical order",
+        "A graph traversal order"
+      ],
+      "answer": 0,
+      "explanation": "Principal Disjunctive Normal Form is the OR of minterms corresponding to truth-table rows where the formula is true.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q124",
+      "subject": "Discrete Mathematics",
+      "topic": "Normal Forms",
+      "difficulty": "Medium",
+      "question": "What does PCNF represent?",
+      "options": [
+        "A conjunction of maxterms for which the proposition is false",
+        "A disjunction of minterms for which the proposition is false",
+        "A sorted truth table",
+        "A relation matrix only"
+      ],
+      "answer": 0,
+      "explanation": "Principal Conjunctive Normal Form is the AND of maxterms associated with truth-table rows where the formula is false.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q125",
+      "subject": "Discrete Mathematics",
+      "topic": "Sets",
+      "difficulty": "Easy",
+      "question": "What is A union B?",
+      "options": [
+        "The set of elements that belong to A or B or both",
+        "Only elements common to A and B",
+        "Elements in A but not in B",
+        "Elements outside both sets"
+      ],
+      "answer": 0,
+      "explanation": "Union combines all elements that appear in either set, removing duplicates.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q126",
+      "subject": "Discrete Mathematics",
+      "topic": "Sets",
+      "difficulty": "Medium",
+      "question": "If A has 4 elements and B has 3 elements, and A and B are disjoint, how many elements are in A union B?",
+      "options": [
+        "7",
+        "12",
+        "4",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "Disjoint sets have no common elements, so the union size is 4 + 3 = 7.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q127",
+      "subject": "Discrete Mathematics",
+      "topic": "Relations",
+      "difficulty": "Easy",
+      "question": "A relation R on a set A is reflexive when:",
+      "options": [
+        "(a,a) belongs to R for every a in A",
+        "(a,b) belongs to R implies (b,a) belongs to R",
+        "(a,b) and (b,c) imply (a,c)",
+        "No ordered pair belongs to R"
+      ],
+      "answer": 0,
+      "explanation": "Reflexivity requires every element to be related to itself.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q128",
+      "subject": "Discrete Mathematics",
+      "topic": "Relations",
+      "difficulty": "Medium",
+      "question": "A relation that is reflexive, symmetric and transitive is called:",
+      "options": [
+        "An equivalence relation",
+        "A partial function",
+        "A strict order",
+        "A bijection"
+      ],
+      "answer": 0,
+      "explanation": "These three properties define an equivalence relation.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q129",
+      "subject": "Discrete Mathematics",
+      "topic": "Relations",
+      "difficulty": "Medium",
+      "question": "What is an equivalence class of an element a?",
+      "options": [
+        "All elements related to a under the equivalence relation",
+        "Only the element a, in every relation",
+        "All elements not in the set",
+        "The set of relation arrows"
+      ],
+      "answer": 0,
+      "explanation": "The equivalence class of a contains every element equivalent to a.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q130",
+      "subject": "Discrete Mathematics",
+      "topic": "Functions",
+      "difficulty": "Easy",
+      "question": "A function from A to B assigns:",
+      "options": [
+        "Exactly one output in B to each input in A",
+        "At least two outputs in B to each input",
+        "No output to some elements of A",
+        "Every input to every output"
+      ],
+      "answer": 0,
+      "explanation": "A function must assign one and only one output to each element of its domain.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q131",
+      "subject": "Discrete Mathematics",
+      "topic": "Functions",
+      "difficulty": "Medium",
+      "question": "A function is injective when:",
+      "options": [
+        "Different inputs always have different outputs",
+        "Every element of the codomain is used",
+        "Every input maps to itself",
+        "Its domain and codomain are equal"
+      ],
+      "answer": 0,
+      "explanation": "Injectivity means no two distinct domain elements share the same image.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q132",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "difficulty": "Medium",
+      "question": "How many edges does a tree with 9 vertices have?",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "Every finite tree with n vertices has n - 1 edges, so it has 8 edges.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q133",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "difficulty": "Hard",
+      "question": "What is the degree of a vertex in an undirected graph?",
+      "options": [
+        "The number of edges incident to the vertex, with a loop counted twice",
+        "The shortest distance to the root",
+        "The number of vertices in the graph",
+        "The number of connected components"
+      ],
+      "answer": 0,
+      "explanation": "Degree counts incident edge endpoints; an undirected loop contributes two to the vertex degree.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q134",
+      "subject": "Discrete Mathematics",
+      "topic": "Inclusion-Exclusion",
+      "difficulty": "Medium",
+      "question": "For finite sets A and B, what is |A union B|?",
+      "options": [
+        "|A| + |B| - |A intersection B|",
+        "|A| + |B| + |A intersection B|",
+        "|A| times |B|",
+        "|A| - |B|"
+      ],
+      "answer": 0,
+      "explanation": "The intersection is counted twice in |A| + |B|, so it must be subtracted once.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q135",
+      "subject": "Computer Organization",
+      "topic": "Number Systems",
+      "difficulty": "Easy",
+      "question": "What is the binary representation of decimal 10?",
+      "options": [
+        "1010",
+        "1001",
+        "1100",
+        "1110"
+      ],
+      "answer": 0,
+      "explanation": "Decimal 10 equals 8 + 2, which is 1010 in binary.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q136",
+      "subject": "Computer Organization",
+      "topic": "Number Systems",
+      "difficulty": "Easy",
+      "question": "How many bits are in one hexadecimal digit?",
+      "options": [
+        "4",
+        "2",
+        "8",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "One hexadecimal digit represents 16 possible values, requiring 4 binary bits.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q137",
+      "subject": "Computer Organization",
+      "topic": "Data Representation",
+      "difficulty": "Medium",
+      "question": "What is the range of an 8-bit unsigned integer?",
+      "options": [
+        "0 to 255",
+        "-128 to 127",
+        "-255 to 255",
+        "0 to 256"
+      ],
+      "answer": 0,
+      "explanation": "Eight bits represent 2^8 = 256 values, numbered from 0 through 255.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q138",
+      "subject": "Computer Organization",
+      "topic": "CPU",
+      "difficulty": "Easy",
+      "question": "What is the main role of the Control Unit?",
+      "options": [
+        "Direct and coordinate CPU operations",
+        "Store files permanently",
+        "Provide network routing",
+        "Generate monitor pixels directly"
+      ],
+      "answer": 0,
+      "explanation": "The Control Unit issues control signals and coordinates instruction execution across processor components.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q139",
+      "subject": "Computer Organization",
+      "topic": "CPU",
+      "difficulty": "Easy",
+      "question": "Which CPU component performs arithmetic and logical operations?",
+      "options": [
+        "ALU",
+        "Control Unit",
+        "Program Counter",
+        "Cache tag array"
+      ],
+      "answer": 0,
+      "explanation": "The Arithmetic Logic Unit performs operations such as addition, comparison and Boolean logic.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q140",
+      "subject": "Computer Organization",
+      "topic": "Registers",
+      "difficulty": "Medium",
+      "question": "What does the Program Counter normally store?",
+      "options": [
+        "The address of the next instruction to fetch",
+        "The result of every arithmetic operation",
+        "The current disk cylinder",
+        "The operating system password"
+      ],
+      "answer": 0,
+      "explanation": "The Program Counter tracks the address used for the next instruction fetch.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q141",
+      "subject": "Computer Organization",
+      "topic": "Instruction Cycle",
+      "difficulty": "Medium",
+      "question": "Which sequence best describes a basic instruction cycle?",
+      "options": [
+        "Fetch, decode, execute",
+        "Compile, link, print",
+        "Read, write, delete",
+        "Connect, authenticate, disconnect"
+      ],
+      "answer": 0,
+      "explanation": "The CPU fetches an instruction, decodes it and then executes the required operation.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q142",
+      "subject": "Computer Organization",
+      "topic": "Memory Hierarchy",
+      "difficulty": "Easy",
+      "question": "Which memory is normally fastest among these options?",
+      "options": [
+        "CPU registers",
+        "Main memory (RAM)",
+        "SSD",
+        "Magnetic tape"
+      ],
+      "answer": 0,
+      "explanation": "Registers are inside the processor and provide the lowest-latency access among the listed choices.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q143",
+      "subject": "Computer Organization",
+      "topic": "Cache",
+      "difficulty": "Medium",
+      "question": "What is a cache hit?",
+      "options": [
+        "The requested data is found in the cache",
+        "The requested data is missing from all memory",
+        "A CPU instruction is invalid",
+        "A disk read has failed"
+      ],
+      "answer": 0,
+      "explanation": "A cache hit occurs when the requested block is already present in the cache.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q144",
+      "subject": "Computer Organization",
+      "topic": "Cache",
+      "difficulty": "Medium",
+      "question": "Which principle explains why recently accessed data is likely to be accessed again?",
+      "options": [
+        "Temporal locality",
+        "Spatial locality",
+        "Random locality",
+        "Deadlock avoidance"
+      ],
+      "answer": 0,
+      "explanation": "Temporal locality means recently used instructions or data are likely to be reused soon.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q145",
+      "subject": "Computer Organization",
+      "topic": "Pipelining",
+      "difficulty": "Medium",
+      "question": "What is a structural hazard in a CPU pipeline?",
+      "options": [
+        "Two pipeline stages need the same hardware resource at the same time",
+        "A branch changes the instruction path",
+        "An instruction depends on a previous result",
+        "A cache line is clean"
+      ],
+      "answer": 0,
+      "explanation": "A structural hazard occurs when hardware resources cannot support all simultaneous pipeline operations.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q146",
+      "subject": "Computer Organization",
+      "topic": "Pipelining",
+      "difficulty": "Hard",
+      "question": "A data hazard occurs when:",
+      "options": [
+        "An instruction depends on data produced by an earlier instruction that has not completed",
+        "Two instructions use different registers",
+        "The CPU is powered off",
+        "A disk request is queued"
+      ],
+      "answer": 0,
+      "explanation": "A data dependency can make an instruction require a value before the earlier instruction has written it.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q147",
+      "subject": "Computer Organization",
+      "topic": "I/O Organization",
+      "difficulty": "Medium",
+      "question": "What is Direct Memory Access (DMA) used for?",
+      "options": [
+        "Transfer data between I/O devices and memory with limited CPU intervention",
+        "Translate source code to bytecode",
+        "Replace the CPU cache",
+        "Encrypt hard-drive partitions"
+      ],
+      "answer": 0,
+      "explanation": "DMA controllers move blocks of data between peripherals and memory without requiring the CPU to handle every byte.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q148",
+      "subject": "Computer Organization",
+      "topic": "Interrupts",
+      "difficulty": "Hard",
+      "question": "What is the purpose of an interrupt?",
+      "options": [
+        "Notify the CPU that an event needs attention",
+        "Permanently stop all processes",
+        "Increase the clock frequency",
+        "Delete the current instruction"
+      ],
+      "answer": 0,
+      "explanation": "An interrupt requests CPU attention so the processor can service an event, usually through an interrupt handler.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q149",
+      "subject": "Software Engineering",
+      "topic": "SDLC",
+      "difficulty": "Easy",
+      "question": "What is the main goal of requirements analysis?",
+      "options": [
+        "Understand and document what stakeholders need from the system",
+        "Write machine code immediately",
+        "Choose a keyboard layout",
+        "Deploy before testing"
+      ],
+      "answer": 0,
+      "explanation": "Requirements analysis identifies functional and non-functional needs and clarifies system expectations.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q150",
+      "subject": "Software Engineering",
+      "topic": "SDLC",
+      "difficulty": "Easy",
+      "question": "Which SDLC phase normally follows requirements analysis in a sequential waterfall process?",
+      "options": [
+        "System design",
+        "Maintenance",
+        "Retirement",
+        "Final deployment"
+      ],
+      "answer": 0,
+      "explanation": "In a traditional waterfall sequence, design follows requirements analysis before implementation.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q151",
+      "subject": "Software Engineering",
+      "topic": "Agile",
+      "difficulty": "Easy",
+      "question": "What is a sprint in Scrum?",
+      "options": [
+        "A fixed-length iteration in which a usable increment is produced",
+        "A database backup",
+        "A compiler optimization",
+        "A final project invoice"
+      ],
+      "answer": 0,
+      "explanation": "A sprint is a time-boxed period for completing selected work and producing an increment.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q152",
+      "subject": "Software Engineering",
+      "topic": "Testing",
+      "difficulty": "Easy",
+      "question": "What is unit testing?",
+      "options": [
+        "Testing a small isolated component or function",
+        "Testing the entire organization",
+        "Testing only network bandwidth",
+        "Testing after the product is retired"
+      ],
+      "answer": 0,
+      "explanation": "Unit tests focus on individual units of code, often using controlled inputs and expected outputs.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q153",
+      "subject": "Software Engineering",
+      "topic": "Testing",
+      "difficulty": "Medium",
+      "question": "What is regression testing?",
+      "options": [
+        "Re-running tests to check that changes have not broken existing behavior",
+        "Testing only the first version",
+        "Measuring only CPU usage",
+        "Removing old requirements"
+      ],
+      "answer": 0,
+      "explanation": "Regression testing detects unintended effects of code changes on previously working functionality.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q154",
+      "subject": "Software Engineering",
+      "topic": "Testing",
+      "difficulty": "Medium",
+      "question": "Which testing technique designs test cases from equivalence classes of input values?",
+      "options": [
+        "Equivalence partitioning",
+        "Pair programming",
+        "Code review",
+        "Load balancing"
+      ],
+      "answer": 0,
+      "explanation": "Equivalence partitioning groups inputs expected to behave similarly and selects representative tests.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q155",
+      "subject": "Software Engineering",
+      "topic": "Design",
+      "difficulty": "Medium",
+      "question": "What does high cohesion mean in software design?",
+      "options": [
+        "A module's responsibilities are closely related",
+        "A module depends on every other module",
+        "A module contains unrelated features",
+        "The system has no interfaces"
+      ],
+      "answer": 0,
+      "explanation": "High cohesion means the elements within a module work toward one focused responsibility.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q156",
+      "subject": "Software Engineering",
+      "topic": "Design",
+      "difficulty": "Medium",
+      "question": "Why is low coupling generally desirable?",
+      "options": [
+        "It reduces the impact of changes between modules",
+        "It forces all modules into one file",
+        "It prevents reuse",
+        "It removes the need for testing"
+      ],
+      "answer": 0,
+      "explanation": "Low coupling limits dependencies, so a change in one module is less likely to break others.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q157",
+      "subject": "Software Engineering",
+      "topic": "Version Control",
+      "difficulty": "Easy",
+      "question": "What is the purpose of a Git commit?",
+      "options": [
+        "Record a snapshot of staged changes in repository history",
+        "Upload a website automatically in every case",
+        "Delete all branches",
+        "Install dependencies"
+      ],
+      "answer": 0,
+      "explanation": "A commit records staged changes with a message and becomes part of the repository's history.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q158",
+      "subject": "Software Engineering",
+      "topic": "Version Control",
+      "difficulty": "Medium",
+      "question": "What does a Git branch allow a developer to do?",
+      "options": [
+        "Work on a separate line of development",
+        "Encrypt the repository",
+        "Remove the commit history",
+        "Run a program without source code"
+      ],
+      "answer": 0,
+      "explanation": "A branch is a movable reference that supports parallel work without changing another branch's tip.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q159",
+      "subject": "Software Engineering",
+      "topic": "Project Management",
+      "difficulty": "Medium",
+      "question": "What is a project risk?",
+      "options": [
+        "An uncertain event that could affect project objectives",
+        "A guaranteed completed task",
+        "A code formatting rule",
+        "A database primary key"
+      ],
+      "answer": 0,
+      "explanation": "Risk combines uncertainty with a possible impact on scope, schedule, cost or quality.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q160",
+      "subject": "Software Engineering",
+      "topic": "Maintenance",
+      "difficulty": "Medium",
+      "question": "What is corrective maintenance?",
+      "options": [
+        "Changing software to fix defects discovered after delivery",
+        "Adding a new feature for a new market",
+        "Changing the platform to improve compatibility",
+        "Refactoring only for readability"
+      ],
+      "answer": 0,
+      "explanation": "Corrective maintenance addresses faults or defects found in an operational system.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q161",
+      "subject": "Software Engineering",
+      "topic": "Architecture",
+      "difficulty": "Hard",
+      "question": "What is the primary purpose of a software architecture?",
+      "options": [
+        "Describe the system's major components and their relationships",
+        "List every variable name",
+        "Replace all requirements",
+        "Guarantee zero defects"
+      ],
+      "answer": 0,
+      "explanation": "Architecture communicates high-level structure, responsibilities, interactions and important design decisions.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q162",
+      "subject": "Software Engineering",
+      "topic": "Quality",
+      "difficulty": "Hard",
+      "question": "Which quality attribute describes the ease with which software can be modified and corrected?",
+      "options": [
+        "Maintainability",
+        "Portability",
+        "Throughput",
+        "Availability"
+      ],
+      "answer": 0,
+      "explanation": "Maintainability measures how readily software can be analyzed, changed, tested and corrected.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q163",
+      "subject": "Web Development",
+      "topic": "HTML",
+      "difficulty": "Easy",
+      "question": "What is the purpose of semantic HTML elements such as <main> and <article>?",
+      "options": [
+        "Describe the meaning and structure of page content",
+        "Apply database constraints",
+        "Execute server-side JavaScript",
+        "Encrypt form values"
+      ],
+      "answer": 0,
+      "explanation": "Semantic elements communicate content roles to browsers, assistive technology and developers.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q164",
+      "subject": "Web Development",
+      "topic": "HTML",
+      "difficulty": "Easy",
+      "question": "Which HTML attribute provides alternative text for an image?",
+      "options": [
+        "alt",
+        "title only",
+        "srcset",
+        "role only"
+      ],
+      "answer": 0,
+      "explanation": "The alt attribute provides a text alternative when an image cannot be seen or loaded.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q165",
+      "subject": "Web Development",
+      "topic": "CSS",
+      "difficulty": "Easy",
+      "question": "Which CSS property controls the space inside an element's border?",
+      "options": [
+        "padding",
+        "margin",
+        "outline",
+        "gap only"
+      ],
+      "answer": 0,
+      "explanation": "Padding creates space between the content box and the border.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q166",
+      "subject": "Web Development",
+      "topic": "CSS",
+      "difficulty": "Medium",
+      "question": "In the CSS box model with content-box sizing, what does the declared width normally measure?",
+      "options": [
+        "Content width only",
+        "Content plus padding and border",
+        "Margin width",
+        "Viewport width"
+      ],
+      "answer": 0,
+      "explanation": "With content-box, width applies to the content box; padding and border are added outside it.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q167",
+      "subject": "Web Development",
+      "topic": "JavaScript",
+      "difficulty": "Easy",
+      "question": "Which keyword declares a block-scoped variable that can be reassigned?",
+      "options": [
+        "let",
+        "const",
+        "var only",
+        "static"
+      ],
+      "answer": 0,
+      "explanation": "let declares a block-scoped binding that may be reassigned.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q168",
+      "subject": "Web Development",
+      "topic": "JavaScript",
+      "difficulty": "Medium",
+      "question": "What does `===` do in JavaScript?",
+      "options": [
+        "Compares values without type coercion",
+        "Assigns a value",
+        "Compares only types",
+        "Always converts both operands to strings"
+      ],
+      "answer": 0,
+      "explanation": "Strict equality compares without implicit type conversion.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q169",
+      "subject": "Web Development",
+      "topic": "DOM",
+      "difficulty": "Medium",
+      "question": "What does `document.querySelector()` return?",
+      "options": [
+        "The first element matching a CSS selector, or null",
+        "Every matching element as an array",
+        "The page HTML as JSON",
+        "A network response"
+      ],
+      "answer": 0,
+      "explanation": "querySelector returns the first matching Element or null if no element matches.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q170",
+      "subject": "Web Development",
+      "topic": "HTTP",
+      "difficulty": "Easy",
+      "question": "Which HTTP method is commonly used to retrieve a representation of a resource?",
+      "options": [
+        "GET",
+        "POST",
+        "PATCH",
+        "DELETE"
+      ],
+      "answer": 0,
+      "explanation": "GET requests a representation and is defined as a safe, idempotent HTTP method.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q171",
+      "subject": "Web Development",
+      "topic": "HTTP",
+      "difficulty": "Medium",
+      "question": "What does HTTP status code 404 indicate?",
+      "options": [
+        "The requested resource was not found",
+        "The request succeeded",
+        "The server is redirecting permanently",
+        "The client is unauthorized"
+      ],
+      "answer": 0,
+      "explanation": "404 Not Found means the server did not find a current representation for the target resource.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q172",
+      "subject": "Web Development",
+      "topic": "APIs",
+      "difficulty": "Medium",
+      "question": "What is JSON commonly used for in web applications?",
+      "options": [
+        "Representing structured data exchanged between systems",
+        "Styling HTML elements",
+        "Compiling CSS",
+        "Encrypting network connections"
+      ],
+      "answer": 0,
+      "explanation": "JSON is a text-based data interchange format with objects, arrays, strings, numbers and other values.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q173",
+      "subject": "Web Development",
+      "topic": "Browser Security",
+      "difficulty": "Hard",
+      "question": "What is the purpose of the same-origin policy?",
+      "options": [
+        "Restrict scripts from freely reading data from a different origin",
+        "Block every image from loading",
+        "Force every website to use one domain",
+        "Disable HTTPS"
+      ],
+      "answer": 0,
+      "explanation": "The same-origin policy limits cross-origin interactions to reduce the risk of one site reading another site's sensitive data.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q174",
+      "subject": "Web Development",
+      "topic": "Accessibility",
+      "difficulty": "Medium",
+      "question": "Why should form inputs have associated labels?",
+      "options": [
+        "They identify the control and improve accessibility and usability",
+        "They automatically validate every value",
+        "They encrypt form submissions",
+        "They replace keyboard navigation"
+      ],
+      "answer": 0,
+      "explanation": "Labels provide a programmatic name and a clickable association for the corresponding form control.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q175",
+      "subject": "Web Development",
+      "topic": "Responsive Design",
+      "difficulty": "Medium",
+      "question": "Which CSS technique is commonly used to apply styles at different viewport widths?",
+      "options": [
+        "Media queries",
+        "SQL joins",
+        "Event bubbling",
+        "HTTP headers"
+      ],
+      "answer": 0,
+      "explanation": "Media queries apply conditional CSS based on viewport or device characteristics.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q176",
+      "subject": "Web Development",
+      "topic": "Web Performance",
+      "difficulty": "Hard",
+      "question": "What is lazy loading for off-screen images?",
+      "options": [
+        "Delay loading images until they are near the viewport",
+        "Load every image before HTML",
+        "Convert images to database rows",
+        "Remove the image alt attribute"
+      ],
+      "answer": 0,
+      "explanation": "Lazy loading defers non-critical images, reducing initial network work and potentially improving page load performance.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q177",
+      "subject": "Mathematics and Aptitude",
+      "topic": "Percentages",
+      "difficulty": "Easy",
+      "question": "What is 20% of 250?",
+      "options": [
+        "50",
+        "25",
+        "40",
+        "75"
+      ],
+      "answer": 0,
+      "explanation": "20% is 0.2, and 0.2 multiplied by 250 equals 50.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q178",
+      "subject": "Mathematics and Aptitude",
+      "topic": "Ratios",
+      "difficulty": "Easy",
+      "question": "If the ratio of A to B is 3:5 and A is 18, what is B?",
+      "options": [
+        "30",
+        "24",
+        "27",
+        "36"
+      ],
+      "answer": 0,
+      "explanation": "The scale factor is 18 divided by 3, which is 6; B is 5 times 6 = 30.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q179",
+      "subject": "Mathematics and Aptitude",
+      "topic": "Averages",
+      "difficulty": "Easy",
+      "question": "What is the arithmetic mean of 4, 8 and 12?",
+      "options": [
+        "8",
+        "6",
+        "10",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "The sum is 24 and there are 3 values, so the mean is 24/3 = 8.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q180",
+      "subject": "Mathematics and Aptitude",
+      "topic": "Profit and Loss",
+      "difficulty": "Medium",
+      "question": "An item costs ₹400 and sells for ₹500. What is the profit percentage on cost price?",
+      "options": [
+        "25%",
+        "20%",
+        "10%",
+        "30%"
+      ],
+      "answer": 0,
+      "explanation": "Profit is ₹100; 100/400 × 100 = 25%.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q181",
+      "subject": "Mathematics and Aptitude",
+      "topic": "Time and Work",
+      "difficulty": "Medium",
+      "question": "If a worker completes a job in 6 days at a constant rate, what fraction of the job is completed in one day?",
+      "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "1/12"
+      ],
+      "answer": 0,
+      "explanation": "A constant daily rate is the reciprocal of the total number of days, so it is 1/6 per day.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q182",
+      "subject": "Mathematics and Aptitude",
+      "topic": "Speed Distance Time",
+      "difficulty": "Easy",
+      "question": "A vehicle travels 120 km in 2 hours. What is its average speed?",
+      "options": [
+        "60 km/h",
+        "40 km/h",
+        "80 km/h",
+        "120 km/h"
+      ],
+      "answer": 0,
+      "explanation": "Average speed equals distance divided by time: 120/2 = 60 km/h.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q183",
+      "subject": "Mathematics and Aptitude",
+      "topic": "Probability",
+      "difficulty": "Medium",
+      "question": "A fair six-sided die is rolled once. What is the probability of getting an even number?",
+      "options": [
+        "1/2",
+        "1/3",
+        "1/6",
+        "2/3"
+      ],
+      "answer": 0,
+      "explanation": "The even outcomes are 2, 4 and 6, so the probability is 3/6 = 1/2.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q184",
+      "subject": "Mathematics and Aptitude",
+      "topic": "Permutations",
+      "difficulty": "Medium",
+      "question": "How many different arrangements are possible for 3 distinct books on a shelf?",
+      "options": [
+        "6",
+        "3",
+        "9",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "The number of permutations is 3! = 3 × 2 × 1 = 6.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q185",
+      "subject": "Mathematics and Aptitude",
+      "topic": "Algebra",
+      "difficulty": "Easy",
+      "question": "If 3x + 5 = 20, what is x?",
+      "options": [
+        "5",
+        "3",
+        "10",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "Subtract 5 to get 3x = 15, then divide by 3 to get x = 5.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q186",
+      "subject": "Mathematics and Aptitude",
+      "topic": "Number Systems",
+      "difficulty": "Medium",
+      "question": "What is the least common multiple of 6 and 8?",
+      "options": [
+        "24",
+        "12",
+        "48",
+        "14"
+      ],
+      "answer": 0,
+      "explanation": "The smallest positive number divisible by both 6 and 8 is 24.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q187",
+      "subject": "Mathematics and Aptitude",
+      "topic": "Sequences",
+      "difficulty": "Medium",
+      "question": "What is the next term in the arithmetic sequence 5, 9, 13, 17, ...?",
+      "options": [
+        "21",
+        "20",
+        "22",
+        "25"
+      ],
+      "answer": 0,
+      "explanation": "The common difference is 4, so the next term is 17 + 4 = 21.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q188",
+      "subject": "Mathematics and Aptitude",
+      "topic": "Geometry",
+      "difficulty": "Easy",
+      "question": "What is the area of a rectangle of length 8 cm and width 3 cm?",
+      "options": [
+        "24 cm²",
+        "11 cm²",
+        "22 cm²",
+        "48 cm²"
+      ],
+      "answer": 0,
+      "explanation": "The area of a rectangle is length multiplied by width, so 8 × 3 = 24 cm².",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q189",
+      "subject": "Mathematics and Aptitude",
+      "topic": "Data Interpretation",
+      "difficulty": "Hard",
+      "question": "A value increases from 80 to 100. What is the percentage increase relative to the original value?",
+      "options": [
+        "25%",
+        "20%",
+        "Addition of 20%",
+        "125%"
+      ],
+      "answer": 0,
+      "explanation": "The increase is 20; divide by the original 80 and multiply by 100 to get 25%.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q190",
+      "subject": "Mathematics and Aptitude",
+      "topic": "Logical Reasoning",
+      "difficulty": "Hard",
+      "question": "All roses are flowers. Some flowers fade quickly. Which conclusion must be true?",
+      "options": [
+        "All roses are flowers",
+        "All roses fade quickly",
+        "Some roses fade quickly",
+        "No flowers are roses"
+      ],
+      "answer": 0,
+      "explanation": "The first statement directly establishes that every rose belongs to the set of flowers; the second does not prove that any rose fades quickly.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q191",
+      "subject": "General Computer Science",
+      "topic": "Algorithms",
+      "difficulty": "Easy",
+      "question": "What is an algorithm?",
+      "options": [
+        "A finite, well-defined sequence of steps to solve a problem",
+        "A physical input device",
+        "A database password",
+        "A network cable standard"
+      ],
+      "answer": 0,
+      "explanation": "An algorithm describes a finite, unambiguous procedure that transforms input into a result.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q192",
+      "subject": "General Computer Science",
+      "topic": "Programming Languages",
+      "difficulty": "Easy",
+      "question": "What is the main role of a compiler?",
+      "options": [
+        "Translate source code into another form such as machine code or bytecode",
+        "Design a database schema automatically",
+        "Allocate IP addresses",
+        "Display web pages only"
+      ],
+      "answer": 0,
+      "explanation": "A compiler translates a program from a source language to a target representation and may perform checks and optimizations.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q193",
+      "subject": "General Computer Science",
+      "topic": "Operating Systems",
+      "difficulty": "Easy",
+      "question": "Which component manages processes and memory for running programs?",
+      "options": [
+        "Operating system",
+        "Spreadsheet",
+        "Web server certificate",
+        "Image editor"
+      ],
+      "answer": 0,
+      "explanation": "The operating system manages hardware resources and provides services to running applications.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q194",
+      "subject": "General Computer Science",
+      "topic": "Networking",
+      "difficulty": "Easy",
+      "question": "What does an IP address identify at the network layer?",
+      "options": [
+        "A logical network interface address",
+        "A user's password",
+        "A CPU instruction",
+        "A file extension"
+      ],
+      "answer": 0,
+      "explanation": "IP addresses identify network interfaces for packet delivery across IP networks.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q195",
+      "subject": "General Computer Science",
+      "topic": "Cybersecurity",
+      "difficulty": "Medium",
+      "question": "What is phishing?",
+      "options": [
+        "A deceptive attempt to obtain sensitive information by impersonation",
+        "A method of compressing a file",
+        "A disk scheduling algorithm",
+        "A database normalization form"
+      ],
+      "answer": 0,
+      "explanation": "Phishing uses deceptive messages or sites to trick people into revealing credentials or other sensitive data.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q196",
+      "subject": "General Computer Science",
+      "topic": "Cybersecurity",
+      "difficulty": "Medium",
+      "question": "What is the main purpose of a cryptographic hash function?",
+      "options": [
+        "Map input data to a fixed-length digest",
+        "Encrypt data so only a key holder can decrypt it",
+        "Compress files reversibly",
+        "Assign a MAC address"
+      ],
+      "answer": 0,
+      "explanation": "A cryptographic hash produces a fixed-size digest and is designed to make finding collisions or reversing the input computationally difficult.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q197",
+      "subject": "General Computer Science",
+      "topic": "Data Structures",
+      "difficulty": "Medium",
+      "question": "Which data structure is commonly used to implement a priority queue efficiently?",
+      "options": [
+        "Heap",
+        "Stack only",
+        "Unsorted linked list only",
+        "Trie only"
+      ],
+      "answer": 0,
+      "explanation": "A binary heap supports efficient insertion and removal of the highest- or lowest-priority element.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q198",
+      "subject": "General Computer Science",
+      "topic": "Databases",
+      "difficulty": "Medium",
+      "question": "What is metadata?",
+      "options": [
+        "Data that describes other data",
+        "A duplicate copy of every row",
+        "A network routing protocol",
+        "A programming loop"
+      ],
+      "answer": 0,
+      "explanation": "Metadata describes the structure, meaning, origin or properties of other data.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q199",
+      "subject": "General Computer Science",
+      "topic": "Cloud Computing",
+      "difficulty": "Hard",
+      "question": "What does elasticity mean in cloud computing?",
+      "options": [
+        "Resources can scale up or down with changing demand",
+        "All resources must remain fixed",
+        "Data is always stored on one laptop",
+        "The network works without servers"
+      ],
+      "answer": 0,
+      "explanation": "Elasticity allows resources to be provisioned and released as workload demand changes.",
+      "source": "generated-practice-not-official-pyq"
+    },
+    {
+      "id": "q200",
+      "subject": "General Computer Science",
+      "topic": "Software Development",
+      "difficulty": "Hard",
+      "question": "What is continuous integration (CI)?",
+      "options": [
+        "Frequently merge changes and automatically build and test them",
+        "Release software once every decade",
+        "Write tests only after deployment",
+        "Avoid using version control"
+      ],
+      "answer": 0,
+      "explanation": "CI integrates small code changes often and runs automated validation to detect integration issues early.",
+      "source": "generated-practice-not-official-pyq"
+    }
+  ]
+}
